@@ -1,0 +1,1 @@
+* According to tutorial, files balena-image.bbappend and balena-image-flasher.bbappend needed to be added to recipes-core/images folder. Upon inspection the meta-balena-common did not contain recipes of the same name to append to. Therefore, I had to replace "balena" with "resin" in the file names to match files found in provided layer.
