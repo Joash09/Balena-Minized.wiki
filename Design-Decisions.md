@@ -4,7 +4,8 @@
 
 ## Linux with only Xilinx BSP build (warrior branch)
 * Build error "u-boot/1_2019.01-r0/build/u-boot.elf': No such file or directory"
-* Upon inspection, a patch for *-zynq7 boards in meta-xilinx-bsp is said to have resolved the issue for boards supported by this layer. I copied the patch to work for meta-xilinx-contrib layer which supports the Minized board
+* Upon inspection, a patch for *-zynq7 boards in meta-xilinx-bsp is said to have resolved the issue for boards supported by this layer. I copied the patch to work for meta-xilinx-contrib layer which supports the Minized board  
+Add line: UBOOT_ELF_zynq = "u-boot"
 
 ## Balena tutorial file rename
 * According to tutorial, files balena-image.bbappend and balena-image-flasher.bbappend needed to be added to recipes-core/images folder. Upon inspection the meta-balena-common did not contain recipes of the same name to append to. Therefore, I had to replace "balena" with "resin" in the file names to match files found in provided layer.
