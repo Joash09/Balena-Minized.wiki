@@ -8,6 +8,10 @@
 Add line: UBOOT_ELF_zynq = "u-boot"
 * Needed to fix GPIO clk. Error of "no input clock found" for GPIO pins. Added patch as suggested by Dan Collins
 
+## Kernel Issues
+* Despite trying various patches and using updated branches, the kernel panic error still persisted. It was then assumed it might be caused due the rootfs not being found. This is probably because eMMC isn't formatted correctly.
+* Need to format the eMMC before usage,
+
 ## Balena tutorial file rename
 * According to tutorial, files balena-image.bbappend and balena-image-flasher.bbappend needed to be added to recipes-core/images folder. Upon inspection the meta-balena-common did not contain recipes of the same name to append to. Therefore, I had to replace "balena" with "resin" in the file names to match files found in provided layer.
 * Similarly I had to change names for recipes-support files
