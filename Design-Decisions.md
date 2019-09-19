@@ -17,3 +17,5 @@ Add line: UBOOT_ELF_zynq = "u-boot"
 * Similarly I had to change names for recipes-support files
 * It was often the case for missing recipes that I had to find a layer that was missing and include it.
 
+## Balena Layer includes
+* The local.conf.sample must include BALENA_STORAGE_minized-zynq7 = "overlay2" to prevent compilation error
