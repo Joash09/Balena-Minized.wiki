@@ -19,4 +19,4 @@ Add line: UBOOT_ELF_zynq = "u-boot"
 
 ## Balena Layer includes
 * The local.conf.sample must include BALENA_STORAGE_minized-zynq7 = "overlay2" to prevent compilation error
-* Needed to set busybox PTEST_BINDIR = "0" to prevent compilation error. File already existed
+* Needed to set busybox PTEST_BINDIR = "0" in a .bbappend file to prevent compilation error. (File already existed) 
