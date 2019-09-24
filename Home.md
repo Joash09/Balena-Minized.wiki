@@ -2,7 +2,12 @@
 
 Compiled by Joash Naidoo
 
-This repository contains all necessary layers required to build BalenaOS for Avnet Minized board. This Wiki documents the pipeline to prepare, build and flash and BalenaOS to a Minized board. 
+This repository contains all necessary layers required to build a minimal Linux environment and BalenaOS for Avnet Minized board. Depending on which Linux operating system you would like on your board, you can checkout the relevant branch and then run the build script. This Wiki documents the pipeline to prepare, build and flash either minimal Linux or BalenaOS to a Minized board. 
+
+|Branch|Operating System|
+|---|---|
+|xlnx-bsp| Minimal Linux environment for Minized |
+|balenaos| BalenaOS for Minized|
 
 ## Pipeline
 1. [How the project is structured]()
