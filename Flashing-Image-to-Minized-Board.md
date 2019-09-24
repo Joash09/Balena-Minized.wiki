@@ -1,3 +1,4 @@
+# Information
 The following pipeline for flashing an image to the Minized board was adapted by Dan Collins. (found [here](https://www.collinsnz.com/booting-yocto-on-the-avnet-minized.html))
 
 After Bitbake has run the following files are produced in the ```<project-root>/build/tmp/deploy/images/minized-zynq7``` folder. 
@@ -15,3 +16,9 @@ Copy the uEnv.txt file, minized-zynq7.dts and uImage onto the mmcblk1p1 partitio
 The root file system and additional modules should be extracted to the mmcblkp2 partition of the eMMC. 
 
 A ```u-boot``` image is also produced. This will be used to generate BOOT.bin image using the Petalinux bootgen command. The BOOT.bin contains 3 files namely, the zynq_fsbl.elf, bitstream and u-boot (generated from bitbake). 
+
+# Creating BOOT.BIN
+[[images/CreateBootImage.png]]
+
+# Flashing Image to Minized
+[[images/ProgammingFlash.png]]
