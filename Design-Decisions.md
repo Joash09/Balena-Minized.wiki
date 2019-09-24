@@ -6,7 +6,7 @@
 * Build error "u-boot/1_2019.01-r0/build/u-boot.elf': No such file or directory"
 * Upon inspection, a patch for *-zynq7 boards in meta-xilinx-bsp is said to have resolved the issue for boards supported by this layer. I copied the patch to work for meta-xilinx-contrib layer which supports the Minized board  
 Add line: UBOOT_ELF_zynq = "u-boot"
-* Needed to fix GPIO clk. Error of "no input clock found" for GPIO pins. Added patch as suggested by Dan Collins
+* Needed to fix GPIO clk. Error of "no input clock found" for GPIO pins. Added patch as suggested by Dan Collins (still not working)
 
 ## Kernel Issues
 * Despite trying various patches and using updated branches, the kernel panic error still persisted. It was then assumed it might be caused due the rootfs not being found. This is probably because eMMC isn't formatted correctly.
