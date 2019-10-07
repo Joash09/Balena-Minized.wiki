@@ -14,5 +14,5 @@ This repository contains all necessary layers required to build a minimal Linux 
 2. [Building BalenaOS using Yocto build system]()
 3. [Formatting eMMC for Minized board](https://github.com/Joash09/Balena-Minized/wiki/Formatting-eMMC-for-Minized-Board)
 3. [Flashing BalenaOS to Minized board](https://github.com/Joash09/Balena-Minized/wiki/Flashing-Image-to-Minized-Board)
-4. [Setting up OpenBalena on server]()
+4. [Setting up OpenBalena on server](https://github.com/Joash09/Balena-Minized/wiki/Setting-up-openBalena)
 5. [Dealing with Common issues](https://github.com/Joash09/Balena-Minized/wiki/Possible-Issues)
