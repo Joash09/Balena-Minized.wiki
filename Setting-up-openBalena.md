@@ -1,5 +1,5 @@
 # Introduction
-Balena provides the following [documentation](https://www.balena.io/open/docs/getting-started) to setup openBalena, creating a Balena application and deploying application to a BalenaOS device. The provided documentation expects the user to have two separate machines to run the server and Balena CLI respectively. Furthermore, the documentation is specifically to run on Ubuntu Server 18.04. This project ran both the server and CLI on the same machine using Ubuntu Desktop 18.04. The documentation is thorough however the following tips are provided for convenience. 
+Balena provides the following [documentation](https://www.balena.io/open/docs/getting-started) to setup openBalena, creating a Balena application and deploying application to a BalenaOS device. The provided documentation expects the user to have two separate machines to run the server and Balena CLI respectively. Furthermore, the documentation is specifically to run on Ubuntu Server 18.04. This project ran both the server and CLI on the same machine using Ubuntu Desktop 18.04. Furthermore a hotspot created  The documentation is thorough however the following tips are provided for convenience. 
 
 # Setting up openBalena on a laptop
 0. ```apt-get``` has been deprecated for Ubuntu. Alternatively a user can use ```apt``` package manager.  
@@ -35,11 +35,17 @@ npm install balena-cli -g --production --unsafe-perm
 ```
 balenaUrl: "openBalena.com"
 ```
-8. Export self-signed certificates
-
+8. Export self-signed certificates. 
+Trying to login following the documentation produced an error. A forum suggested adding the first line to avoid the error. I have adjusted the path of ca.crt (line 2) from documentation as it isn't obvious where to find the file. These commands need to be re-run everytime you'd like to login into the openBalena instance.
 ```
+export BALENARC_BALENA_URL=openbalena.com
 export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.cr
-$ sudo cp ca.crt /usr/local/share/ca-certificates/ca.crt
+```
+These commands need to be only run once.
+```
+export BALENARC_BALENA_URL=openbalena.com
+export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.cr
+$ sudo cp ~/open-balena/config/root/ca.crt /usr/local/share/ca-certificates/ca.crt
 $ sudo update-ca-certificates
 $ sudo systemctl restart docker
 ```
