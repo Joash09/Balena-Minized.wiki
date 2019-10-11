@@ -39,12 +39,12 @@ balenaUrl: "openBalena.com"
 Trying to login following the documentation produced an error. A forum suggested adding the first line to avoid the error. I have adjusted the path of ca.crt (line 2) from documentation as it isn't obvious where to find the file. These commands need to be re-run everytime you'd like to login into the openBalena instance.
 ```
 export BALENARC_BALENA_URL=openbalena.com
-export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.cr
+export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.crt
 ```
 These commands need to be only run once.
 ```
 export BALENARC_BALENA_URL=openbalena.com
-export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.cr
+export NODE_EXTRA_CA_CERTS=~/open-balena/config/certs/root/ca.crt
 $ sudo cp ~/open-balena/config/root/ca.crt /usr/local/share/ca-certificates/ca.crt
 $ sudo update-ca-certificates
 $ sudo systemctl restart docker
