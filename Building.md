@@ -1,5 +1,5 @@
 After cloning the repository run the following commands to set up the directory for building.
-````
+```
 submodule init
 submodule update
 ```
