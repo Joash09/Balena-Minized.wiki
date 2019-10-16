@@ -16,3 +16,6 @@ This repository contains all necessary layers required to build a minimal Linux 
 3. [Flashing BalenaOS to Minized board](https://github.com/Joash09/Balena-Minized/wiki/Flashing-Image-to-Minized-Board)
 4. [Setting up OpenBalena on server](https://github.com/Joash09/Balena-Minized/wiki/Setting-up-openBalena)
 5. [Dealing with Common issues](https://github.com/Joash09/Balena-Minized/wiki/Dealing-with-Common-Issues)
+
+## Other
+Some of the challenges encountered is documented [here](https://github.com/Joash09/Balena-Minized/wiki/Design-Decisions)
